@@ -1,64 +1,43 @@
-# Social App
+# 💬 Social App — Plateforme Sociale Laravel
 
-Application web basée sur Laravel, développée autour d’une plateforme sociale avec une architecture backend structurée, une base de données et des outils frontend modernes.
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-F7523F?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-## Présentation
+Application web sociale construite avec **Laravel** en architecture MVC propre, intégrant Eloquent ORM, migrations de base de données, gestion des assets avec Vite et structure de tests PHPUnit.
 
-Ce projet est développé avec Laravel et suit l’architecture MVC du framework. Il comprend la logique applicative, les migrations de base de données, les routes, les ressources et les outils nécessaires à la gestion des assets frontend.
+## ✨ Fonctionnalités & points techniques
 
-## Fonctionnalités
+- Architecture **MVC** structurée avec Laravel et templates Blade
+- Modèles **Eloquent ORM**, migrations et seeders MySQL
+- Routage web structuré et logique contrôleur modulaire
+- Bundling frontend moderne avec **Vite**
+- Configuration prête pour les tests automatisés avec **PHPUnit**
 
-- Structure d’application web orientée utilisateurs
-- Architecture MVC avec Laravel
-- Migrations et modèles de données
-- Gestion des routes
-- Gestion des assets frontend avec Vite
-- Structure dédiée aux tests
+## 📁 Structure du projet
 
-## Technologies utilisées
+- `app/` — modèles, contrôleurs et logique applicative
+- `database/` — migrations et seeders
+- `resources/` — vues Blade et assets frontend
+- `routes/` — routes de l'application
+- `tests/` — tests automatisés PHPUnit
 
-- PHP
-- Laravel
-- JavaScript
-- Vite
-- HTML5 / CSS3
-- MySQL
-- PHPUnit
-
-## Installation
+## ⚙️ Installation en local
 
 ```bash
 composer install
 npm install
-```
-
-Configurer l’environnement :
-
-```bash
 cp .env.example .env
 php artisan key:generate
-```
-
-Configurer ensuite la base de données dans le fichier `.env`, puis lancer :
-
-```bash
+# Configurer la base de données dans .env
 php artisan migrate
 php artisan serve
 npm run dev
 ```
 
-## Structure du projet
+## 👨‍💻 Auteur
 
-- `app/` — logique applicative
-- `database/` — migrations et seeders
-- `resources/` — ressources frontend
-- `routes/` — routes de l’application
-- `tests/` — tests automatisés
-- `public/` — ressources publiques
-
-## Auteur
-
-**Marouane El Khayati**  
-Développeur Web Full Stack
-
-[GitHub](https://github.com/marouanex06)
+**Marouane El Khayati** — Développeur Web Full Stack (React.js · Laravel · MySQL)  
+[🌐 Portfolio](https://portfolio-1-omega-mocha.vercel.app) · [💼 LinkedIn](https://www.linkedin.com/in/marouane-el-khayati-1b89a1313/) · [🐙 GitHub](https://github.com/marouanex06)
